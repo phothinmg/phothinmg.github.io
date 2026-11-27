@@ -1,10 +1,13 @@
 ---
 # cspell:disable
-layout: blog
+layout: post
 title: Julian Period and Julian Day
 summary: >
   Notes on Julian Period, Julian Day, and converting Gregorian dates for astronomical and calendar calculations.
 publish_date: 2025-11-08
+tags:
+  - javascript
+  - burmese-calendar
 ---
 
 <!-- markdownlint-disable MD001 -->

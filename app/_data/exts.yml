@@ -1,0 +1,17 @@
+ext_map:
+  - slug: js
+    label: JS
+  - slug: ts
+    label: TS
+  - slug: rust
+    label: Rust
+  - slug: ruby
+    label: Ruby
+  - slug: cpp
+    label: C++
+extensions:
+  - js
+  - ts
+  - rust
+  - ruby
+  - cpp

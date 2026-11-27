@@ -5,10 +5,10 @@ title: Projects
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">Projects</h2>
+    <h2 class="section-title">Projects/Packages</h2>
     <div class="project-container" id="projects-view">
       {% for project in site.data.projects %}
-        {% include card.html title=project.title summary=project.summary homepage=project.homepage github=project.github npm=project.npm gems=project.gems
+        {% include card.html title=project.title summary=project.summary homepage=project.homepage github=project.github npm=project.npm gems=project.gems cargo=project.cargo languages=project.languages
         %}
       {% endfor %}
     </div>

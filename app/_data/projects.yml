@@ -1,13 +1,93 @@
+# 1
 - title: susee
   github: https://github.com/phothinmg/susee
+  languages:
+    - ts
+    - rust
   npm: https://www.npmjs.com/package/susee
-  summary: A high-performance TypeScript library bundler
   homepage: https://suseejs.org/
+  summary: |
+    TypeScript bundler powered by oxc, specialized for library packages.
+    Unlike general-purpose bundlers, susee focuses on consolidating a package's local TypeScript dependency tree 
+    into consolidated source units and compiling them into dual-format artifacts (ESM and CommonJS).
+# 2
+- title: peisar
+  github: https://github.com/phothinmg/peisar
+  languages:
+    - ts
+    - rust
+  npm: https://www.npmjs.com/package/peisar
+  cargo: https://crates.io/crates/peisar
+  homepage: https://phothinmg.github.io/peisar/
+  summary: |
+    Peisar is a high-performance Markdown parser and renderer engineered in Rust, 
+    providing native support for CommonMark, GitHub Flavored Markdown (GFM), 
+    Kramdown block attributes, and multi-format frontmatter extraction.
+# 3
 - title: thetkarit
-  github: https://github.com/phothinmg/thetkarits
+  github: https://github.com/phothinmg/thetkarit
+  languages:
+    - ts
   npm: https://www.npmjs.com/package/thetkarit
-  summary: A software library for Burmese calendar computation and related astronomical calculations.
+  homepage: https://github.com/phothinmg/thetkarit/blob/main/README.md
+  summary: |
+    A software library for Burmese calendar computation and related astronomical calculations.
+    This project focuses on Burmese calendar calculations and astronomy studies and is still under active development.
+# 4
+- title: dependensa
+  github: https://github.com/phothinmg/dependensa
+  languages:
+    - ts
+    - rust
+  npm: https://www.npmjs.com/package/dependensa
+  cargo: https://crates.io/crates/dependensa
+  homepage: https://github.com/phothinmg/dependensa/blob/main/README.md
+  summary: |
+    Susee statically analyzes TypeScript and JavaScript projects to produce a complete dependency graph. 
+    Starting from an entry file, it recursively resolves all local-file imports, NPM module specifiers, 
+    and Node.js built-in module specifiers to build a rich graph object with multiple derived views.
+# 5
 - title: mmcov
   github: https://github.com/phothinmg/mmcov
+  languages:
+    - ts
   npm: https://www.npmjs.com/package/mmcov
-  summary: A Node.js library that converts an lcov.info file into a static HTML coverage site.
+  homepage: https://github.com/phothinmg/mmcov/blob/main/README.md
+  summary: |
+    A Node.js library that converts an lcov.info file into a static HTML coverage site
+# 6
+- title: jekyll-shiki
+  github: https://github.com/phothinmg/jekyll-pagefind
+  languages:
+    - ruby
+  gems: https://rubygems.org/gems/jekyll-shiki
+  homepage: https://phothinmg.github.io/jekyll-shiki/
+  summary: |
+    Jekyll plugin for Shiki JS, that bridges the Ruby-based Jekyll environment with the Node.js Shiki ecosystem.
+# 7
+- title: jekyll-pagefind
+  github: https://github.com/phothinmg/jekyll-pagefind
+  languages:
+    - ruby
+  gems: https://rubygems.org/gems/jekyll-pagefind
+  homepage: https://github.com/phothinmg/jekykll-pagefind/blob/main/README.md
+  summary: |
+    Jekyll-Pagefind is a plugin that runs the Pagefind binary for a Jekyll site.
+# 8
+- title: jekyll-minify-js
+  github: https://github.com/phothinmg/jekyll-minify-js
+  languages:
+    - ruby
+  gems: https://rubygems.org/gems/jekyll-minify-js
+  homepage: https://phothinmg.github.io/jekyll-minify-js/
+  summary: |
+    Jekyll plugin that minifies JavaScript files with Terser after the site is written.
+# 9
+- title: jekyll-tabler
+  github: https://github.com/phothinmg/jekyll-tabler
+  languages:
+    - ruby
+  gems: https://rubygems.org/gems/jekyll-tabler
+  homepage: https://phothinmg.github.io/jekyll-tabler/
+  summary: |
+    Tabler Icons plugin for Jekyll site as liquid tag.

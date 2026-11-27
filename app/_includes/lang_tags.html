@@ -1,0 +1,17 @@
+{% assign exts = include.exts %}
+{% if exts and exts.size > 0 %}
+  <ul class="lang-tags" aria-label="Languages">
+    {% for ext in exts %}
+      {% assign maps = site.data.exts.ext_map %}
+      {% for map in maps %}
+        {% if map.slug == ext %}
+          {% assign class_name = "lang-tag lang-tag--" | append: map.slug %}
+          <li class="{{ class_name }}">
+            <span class="lang-tag__dot" aria-hidden="true"></span>
+            {{ map.label }}
+          </li>
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  </ul>
+{% endif %}

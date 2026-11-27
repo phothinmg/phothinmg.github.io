@@ -11,6 +11,8 @@ layout: default
         <time datetime="{{ page.publish_date | date_to_xmlschema }}">{{ page.publish_date | date: "%B %-d, %Y" }}</time>
       </p>
     </div>
-    <article class="content_body">{{ content }}</article>
+    <div class="article_body" id="article-body">
+      {{ content }}
+    </div>
   </div>
 </section>

@@ -9,40 +9,20 @@ title: Home
 <section id="projects" class="section">
   <div class="container">
     <div class="section-title-container">
-      <h2 class="section-title">Projects</h2>
+      <h2 class="section-title">Projects/Packages</h2>
       <a
         href="/projects"
         class="view-all"
         title="view-all-projects">View All</a>
     </div>
     <div class="project-container" id="project-view-short">
-      {% for project in site.data.projects limit: 3 %}
-        {% include card.html title=project.title summary=project.summary homepage=project.homepage github=project.github npm=project.npm gems=project.gems
+      {% for project in site.data.projects limit: 4 %}
+        {% include card.html title=project.title summary=project.summary homepage=project.homepage github=project.github npm=project.npm gems=project.gems languages=project.languages
         %}
       {% endfor %}
     </div>
   </div>
 </section>
-<!-- Contributions -->
-<section id="contributions" class="section">
-  <div class="container">
-    <div class="section-title-container">
-      <h2 class="section-title">Contributions</h2>
-      <a
-        href="/contributions"
-        class="view-all"
-        title="view-all-projects">View All</a>
-    </div>
-    <div class="project-container" id="contributions-view-short">
-      {% for project in site.data.contributes limit: 3 %}
-        {% include card.html title=project.title summary=project.summary homepage=project.homepage github=project.github npm=project.npm gems=project.gems
-        %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-<!-- Blog -->
-{% comment %} {% include blog_card.html %} {% endcomment %}
 <!-- Crafts -->
 <section id="crafts" class="section">
   <div class="container">

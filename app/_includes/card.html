@@ -13,21 +13,20 @@
         </p>
       {% endif %}
     </div>
+    {% include lang_tags.html exts=include.languages %}
     <div class="badge">
-      {% if include.github %}
-        <a
-          href="{{ include.github }}"
-          aria-label="{{ include.title |  join: ' ' | 'Github' }}"
-          target="_blank"
-          rel="noopener">
-          <img
-            alt="Static Badge"
-            src="https://img.shields.io/badge/github-repo-blue?style=for-the-badge&logo=github"
-            fetchpriority="high"
-            width="126"
-            height="27" />
-        </a>
-      {% endif %}
+      <a
+        href="{{ include.github }}"
+        aria-label="{{ include.title |  join: ' ' | 'Github' }}"
+        target="_blank"
+        rel="noopener">
+        <img
+          alt="Static Badge"
+          src="https://img.shields.io/badge/github-repo-blue?style=for-the-badge&logo=github"
+          fetchpriority="high"
+          width="90"
+          height="19" />
+      </a>
       {% if include.npm %}
         <a
           href="{{ include.npm }}"
@@ -38,8 +37,8 @@
             alt="Static Badge"
             src="https://img.shields.io/badge/npm-package-red?style=for-the-badge&logo=npm"
             fetchpriority="high"
-            width="126"
-            height="27" />
+            width="90"
+            height="19" />
         </a>
       {% endif %}
       {% if include.gems %}
@@ -52,8 +51,22 @@
             alt="Static Badge"
             src="https://img.shields.io/badge/ruby-gems-red?style=for-the-badge&logo=rubygems"
             fetchpriority="high"
-            width="126"
-            height="27" />
+            width="90"
+            height="19" />
+        </a>
+      {% endif %}
+      {% if include.cargo %}
+        <a
+          href="{{ include.cargo }}"
+          aria-label="{{ include.title |  join: ' ' | 'Cargo package' }}"
+          target="_blank"
+          rel="noopener">
+          <img
+            alt="Static Badge"
+            src="https://img.shields.io/badge/cargo-package-orange?style=for-the-badge&logo=rusts"
+            fetchpriority="high"
+            width="90"
+            height="19" />
         </a>
       {% endif %}
     </div>

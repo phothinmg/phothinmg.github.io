@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+<div class="blog_post_container single_article_layout">
+  <main class="blog_content">
+    <header class="article_header">
+      <span class="post_meta" id="post-meta">{{ page.publish_date | date: "%B %-d, %Y" }}</span>
+      <h1 class="entry_title" id="entry-title">{{ page.title }}</h1>
+    </header>
+    <div class="article_body">{{ content }}</div>
+  </main>
+</div>
